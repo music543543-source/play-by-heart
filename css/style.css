@@ -309,11 +309,15 @@ button, input, select {
 
 .section-header-split {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
-  gap: 2rem;
-  align-items: end;
-  padding-bottom: 1.8rem;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.96fr);
+  gap: 2.2rem;
+  align-items: center;
+  padding-bottom: 1.9rem;
   border-bottom: 1px solid var(--rule);
+}
+
+.section-chibi-head {
+  gap: 1.35rem;
 }
 
 .section-title {
@@ -699,25 +703,26 @@ button, input, select {
 
 .editorial-quote-card {
   margin: 0 0 3rem;
-  padding: 1.8rem 2.4rem;
+  padding: 2rem 2.6rem;
   background: var(--paper-card);
   border-top: 2px solid var(--terracotta);
   border-bottom: 1px solid var(--rule);
   box-shadow: var(--shadow-card);
   display: flex;
   align-items: center;
-  gap: 2rem;
+  justify-content: center;
 }
 
 .editorial-quote {
   margin: 0;
   padding: 0;
+  max-width: 780px;
   font-family: var(--font-serif);
   font-size: clamp(1.14rem, 2vw, 1.46rem);
   font-weight: 600;
   line-height: 1.78;
   color: var(--ink-primary);
-  text-align: left;
+  text-align: center;
   text-wrap: balance;
 }
 
