@@ -280,17 +280,22 @@
       "cta": "開啟 SEL 探索網站"
     },
     {
-      "id": "site-gemini-canvas-lab",
-      "badge": "Gemini Canvas・3D 聲學 × 互動測驗",
+      "id": "site-gemini-harmonics",
+      "badge": "Gemini Canvas・3D 聲學動畫",
       "title": "泛音列與聲波物理 3D 互動動畫",
-      "subtitle": "Gemini Canvas 零門檻打造抽象概念視覺化",
-      "description": "運用 Gemini Canvas 開發之音樂聲學互動網頁，將泛音列與聲波震動化為可即時操控的 3D 視覺模型，並於 115 夢 N 全國工作坊同場示範 Gemini Canvas《藝術家 MBTI 性格測驗》等互動工具製作心法。",
+      "subtitle": "Gemini Canvas 零門檻打造抽象音樂聲學視覺化",
+      "description": "運用 Gemini Canvas 開發之音樂聲學互動網頁，將泛音列與聲波震動原理化為可即時觀察與互動的 3D 視覺模型，協助高中生直觀理解音色背後的物理結構，並曾於 115 夢 N 全國工作坊實作示範。",
       "url": "https://share.gemini.google/Ga9TlVaZlKLF",
-      "cta": "開啟 3D 聲波動畫",
-      "extraLink": {
-        "label": "藝術家 MBTI 測驗",
-        "url": "https://share.gemini.google/Ozn9mB0Rtuzd"
-      }
+      "cta": "開啟 3D 聲波動畫"
+    },
+    {
+      "id": "site-gemini-artist-mbti",
+      "badge": "Gemini Canvas・藝術性格測驗",
+      "title": "藝術家 MBTI 性格測驗",
+      "subtitle": "結合藝術創作特質與 MBTI 光譜的互動體驗",
+      "description": "運用 Gemini Canvas 打造之藝術領域性格互動測驗，透過生活化情境提問帶領學習者探索自己的藝術性格與創作視角，並於 115 夢 N 全國工作坊示範教師如何用 AI 零門檻開發專屬課堂互動網頁。",
+      "url": "https://share.gemini.google/Ozn9mB0Rtuzd",
+      "cta": "體驗藝術家 MBTI 測驗"
     }
   ],
   "selWorkshops": [
@@ -317,18 +322,6 @@
       "links": []
     },
     {
-      "id": "sel-overtones",
-      "date": "2025/06/14 ＆ 08/16",
-      "host": "高雄市國教輔導團（國中團／初任教師）",
-      "badge": "音樂療癒 × 心理學跨域",
-      "title": "《弦外之音：音樂療育與自我對話》＆《Let's SEL 聽覺篇》",
-      "summary": "結合對位室內樂團五版〈望春風〉、腦波夾帶與《Weightless》聽覺實驗、Otto Scharmer「聆聽四層次」、周哈里窗與自製《心靈節拍：MBTI 音樂光譜測驗》，為現場教師打造一場融合音樂、認知心理與溫柔覺察的心靈 SPA。",
-      "tags": ["M.U.S.I.C. 模型", "周哈里窗", "聆聽四層次"],
-      "links": [
-        { "label": "體驗《心靈節拍》測驗", "url": "https://wetheclass.my.canva.site/114-6-15-musicmbti", "primary": true }
-      ]
-    },
-    {
       "id": "sel-alliance",
       "date": "2026/01/10",
       "host": "綜合活動領域 × 藝術生活策略聯盟",
@@ -339,7 +332,39 @@
       "links": []
     },
     {
-      "id": "sel-schweitzer",
+      "id": "sel-overtones-jr",
+      "date": "2025/06/14",
+      "host": "高雄市十二年國教輔導團（國中團）",
+      "badge": "音樂療癒 × 心理學跨域",
+      "title": "《弦外之音：音樂療育與自我對話》教學實踐工作坊",
+      "summary": "以「一場獻給現場教師的心靈 SPA」為定位，結合對位室內樂團五版〈望春風〉、腦波夾帶與英國 Marconi Union《Weightless》聽覺實驗、Peter J. Rentfrow「M.U.S.I.C. 音樂偏好模型」、周哈里窗與自製《心靈節拍：MBTI 音樂光譜測驗》，帶領教師透過音樂與心理學展開溫柔對話。",
+      "tags": ["M.U.S.I.C. 模型", "周哈里窗", "心靈節拍 MBTI"],
+      "links": [
+        { "label": "體驗《心靈節拍》測驗", "url": "https://wetheclass.my.canva.site/114-6-15-musicmbti", "primary": true }
+      ]
+    },
+    {
+      "id": "sel-new-teachers-hs",
+      "date": "2025/08/16",
+      "host": "高雄市十二年國教輔導團（高中團・初任教師研習）",
+      "badge": "初任教師培訓・班級經營",
+      "title": "《Let's SEL——班級經營的 Win-Win 策略（聽覺篇）》",
+      "summary": "面向高中初任教師，從「情緒背後藏著需求」切入，結合馬斯洛需求理論、認知心理學、Otto Scharmer「聆聽四層次（下載、事實、同理、生成）」與 Podcast 故事共讀，引導初任教師以傾聽與覺察建立正向雙贏的師生互動。",
+      "tags": ["聆聽四層次", "馬斯洛需求理論", "初任教師班級經營"],
+      "links": []
+    },
+    {
+      "id": "sel-arts-center",
+      "date": "2025/06/17 ＆ 09/09",
+      "host": "國教署普通型高中 藝術生活學科中心",
+      "badge": "全國工作坊 × 線上教案發表",
+      "title": "《破框而出：我們的故事沒有性別限定》性別 × SEL 實作",
+      "summary": "代表藝術生活學科中心辦理全國線上教案示例發表與中正高中全國實體工作坊，示範如何將 SEL 社會覺察、同理心與性別平權議題融入表演藝術課堂，引導高中生在思辨中做出尊重差異與負責任的決定。",
+      "tags": ["性別平權 × SEL", "全國實體工作坊", "教案示例發表"],
+      "links": []
+    },
+    {
+      "id": "sel-nknu-schweitzer",
       "date": "2025/06/23 ＆ 2026/06/29",
       "host": "國立高雄師範大學 史懷哲計畫",
       "badge": "連續兩年受邀・營隊 SEL",
@@ -349,13 +374,13 @@
       "links": []
     },
     {
-      "id": "sel-breaking-nsysu",
-      "date": "2025/09/09 ＆ 2026/05/06",
-      "host": "藝術生活學科中心 × 國立中山大學師培中心",
-      "badge": "課堂實作 × 師資培育",
-      "title": "《破框而出》性別 × SEL 全國工作坊 ＆ 音樂教材教法 SEL",
-      "summary": "一面透過全國實體工作坊與線上發表推廣《破框而出》性別平權與 SEL 課堂實踐，一面在國立中山大學師培中心音樂專長教材教法課中結合 CASEL 與 Jonathan Haidt 心理洞見，將社會情緒素養深植於未來高中音樂教師的課程視野。",
-      "tags": ["性別平權 × SEL", "師培教材教法", "全人藝術課堂"],
+      "id": "sel-nsysu",
+      "date": "2024–2026（連續三年）",
+      "host": "國立中山大學 師資培育中心",
+      "badge": "師培教材教法 × 史懷哲連續三年",
+      "title": "音樂專長教材教法 SEL ＆ 史懷哲計畫帶隊學生培訓",
+      "summary": "除於中山大學師培中心音樂專長教材教法課堂結合 CASEL 與 Jonathan Haidt 心理洞見將 SEL 融入師資培育，更連續三年（113–115 年）受邀為中山大學史懷哲計畫帶隊學生授課，帶領準教師掌握素養教案設計訣竅（From Less to More）、教學策略與營隊試教實戰。",
+      "tags": ["中山史懷哲連續三年", "音樂教材教法 SEL", "教案設計與試教"],
       "links": []
     }
   ],
@@ -959,6 +984,15 @@
     },
     {
       "year": 2026,
+      "date": "2026/03/18",
+      "category": "專題研習",
+      "host": "國立中山大學 師資培育中心（史懷哲計畫）",
+      "title": "連續三年受邀中山大學史懷哲計畫帶隊學生培訓《教案設計訣竅與營隊試教》",
+      "detail": "113 至 115 年連續三年受邀為國立中山大學史懷哲偏鄉服務計畫帶隊學生授課，從 108 課綱核心素養、From Less to More 教案撰寫要點、教學策略融入到隊輔試教回饋，系統陪伴準教師走進服務現場。",
+      "links": []
+    },
+    {
+      "year": 2026,
       "date": "2026/01/10",
       "category": "策略聯盟研習",
       "host": "綜合活動領域・藝術生活策略聯盟",
@@ -1009,7 +1043,7 @@
       "year": 2025,
       "date": "2025/08/16",
       "category": "專題研習",
-      "host": "高雄市教育局十二年國教輔導團（初任教師研習）",
+      "host": "高雄市教育局十二年國教輔導團（高中團・初任教師研習）",
       "title": "《Let's SEL——班級經營的 Win-Win 策略（聽覺篇）》",
       "detail": "結合馬斯洛需求理論、認知心理學、Otto Scharmer「聆聽四層次（下載、事實、同理、生成）」與 Podcast 故事共讀，引導初任教師以溫柔傾聽與音樂性格探索建立正向師生關係。",
       "links": []
