@@ -49,7 +49,7 @@
   async function loadData() {
     if (window.location.protocol !== "file:") {
       try {
-        const res = await fetch("data/portfolio.json", { cache: "no-cache" });
+        const res = await fetch("data/portfolio.json?v=20261228", { cache: "no-cache" });
         if (res.ok) {
           DATA = await res.json();
           return DATA;
@@ -785,13 +785,15 @@
     });
 
     // Event category subfilter
-    $("#eventFilters").addEventListener("click", (e) => {
-      const chip = e.target.closest("[data-ecat]");
-      if (!chip) return;
-      state.eventCategory = chip.dataset.ecat;
-      $$("#eventFilters .chip").forEach((c) => c.classList.toggle("active", c === chip));
-      renderEvents();
-    });
+    if ($("#eventFilters")) {
+      $("#eventFilters").addEventListener("click", (e) => {
+        const chip = e.target.closest("[data-ecat]");
+        if (!chip) return;
+        state.eventCategory = chip.dataset.ecat;
+        $$("#eventFilters .chip").forEach((c) => c.classList.toggle("active", c === chip));
+        renderEvents();
+      });
+    }
 
     // Lecture year filter & search
     if ($("#lectureYearFilters")) {
@@ -804,10 +806,12 @@
       });
     }
 
-    $("#lectureSearch").addEventListener("input", (e) => {
-      state.lectureQuery = e.target.value;
-      renderLectures();
-    });
+    if ($("#lectureSearch")) {
+      $("#lectureSearch").addEventListener("input", (e) => {
+        state.lectureQuery = e.target.value;
+        renderLectures();
+      });
+    }
 
     // Modal closing
     $("#modalClose").addEventListener("click", closeAllModals);
