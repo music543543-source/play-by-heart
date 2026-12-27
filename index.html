@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>慧玩音樂｜樂玩樂有感・洪佳慧的高中音樂教學誌</title>
+  <meta name="description" content="慧玩音樂——樂玩樂有感！高雄市立新莊高中音樂科教師暨秘書洪佳慧（洪洪）個人教學網站，以音樂五大要素（旋律、曲式、節奏、和聲、音色）呈現數位融入音樂教學、CBCI 課程策略、雙語與 SEL 實踐、自製互動網站、18 份公開教案與 70 場全國講座。" />
+
+  <!-- Warm Literary & Musical Magazine Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;600;700;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Subtle editorial paper texture -->
+  <div class="paper-grain" aria-hidden="true"></div>
+  <!-- Reading progress hairline -->
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <!-- Top Editorial Masthead -->
+  <header class="masthead" id="top">
+    <div class="container masthead-meta">
+      <span class="meta-issue" id="metaIssue">VOL. 01 · 1995 — 2026 高中音樂教學誌</span>
+      <a href="#top" class="masthead-brand">
+        <span class="brand-zh">慧玩音樂</span>
+        <span class="brand-sep">·</span>
+        <span class="brand-en">PLAY BY HEART</span>
+      </a>
+      <span class="meta-location" id="metaLocation">KAOHSIUNG, TAIWAN</span>
+    </div>
+
+    <nav class="site-nav" aria-label="音樂五大要素導覽">
+      <div class="container nav-inner">
+        <a href="#top" class="nav-compact-brand">慧玩音樂 · 洪佳慧</a>
+
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="開啟選單">
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links" id="navMenu">
+          <li><a href="#melody"><span class="nav-el-tag">旋律</span>關於佳慧</a></li>
+          <li><a href="#form"><span class="nav-el-tag">曲式</span>課程與教案</a></li>
+          <li><a href="#rhythm"><span class="nav-el-tag">節奏</span>足跡與講座</a></li>
+          <li><a href="#harmony"><span class="nav-el-tag">和聲</span>教學隨筆</a></li>
+          <li><a href="#timbre"><span class="nav-el-tag">音色</span>學生展演</a></li>
+        </ul>
+
+        <a class="nav-yt-btn" id="navYtBtn" href="https://www.youtube.com/channel/UCU6Lo3SMNnBfZsYPgE282jA" target="_blank" rel="noopener noreferrer" title="學生作品與展演頻道：辛茵月的音悅客">
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.2 31.2 0 0 0 24 12a31.2 31.2 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
+          <span>辛茵月的音悅客</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Cover Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">PLAY BY HEART · 高中音樂教育 × 數位融入 × 教學策略</p>
+          <h1 class="hero-title" id="heroTitle">樂玩樂有感<br /><span class="hero-title-sub">讓學生有感的音樂課</span></h1>
+          <p class="hero-lead" id="heroLead">
+            以高中音樂本科為根、以學生為本，結合「數位融入」與「教學策略」兩大核心強項，並在雙語與 SEL 的交會處，陪孩子玩出聽見世界的聲音。
+          </p>
+
+          <div class="hero-author-block">
+            <div class="author-name-col">
+              <span class="author-name">洪佳慧</span>
+              <span class="author-slash" aria-hidden="true">/</span>
+            </div>
+            <ul class="author-role-list" id="heroRoleList">
+              <li>高雄市立新莊高級中學 秘書</li>
+              <li>音樂科／藝術生活科教師</li>
+              <li>「音緣際會」高中音樂教師社群召集人</li>
+            </ul>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#form" class="btn btn-primary">
+              <span>逛逛「不務正樂」與 18 份教案</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="#timbre" class="btn btn-outline">
+              <span>欣賞學生展演與雙頻道</span>
+            </a>
+          </div>
+
+          <dl class="hero-metrics">
+            <div class="metric-item">
+              <dt>典藏公開教案 PDF</dt>
+              <dd><span class="metric-num" id="statLessons">18</span><span class="metric-unit">份</span></dd>
+            </div>
+            <div class="metric-item">
+              <dt>113–115 學年全國講座</dt>
+              <dd><span class="metric-num" id="statLectures">70</span><span class="metric-unit">場</span></dd>
+            </div>
+            <div class="metric-item">
+              <dt>公開授課與跨國交流</dt>
+              <dd><span class="metric-num" id="statEvents">30</span><span class="metric-unit">筆</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-visual reveal">
+          <div class="editorial-frame">
+            <img src="assets/images/hero-editorial.jpg" alt="陽光灑落於音樂與數位創作書桌的溫暖水彩雜誌插畫" loading="eager" />
+          </div>
+          <figcaption class="editorial-caption">
+            <span>FIG. 01 — 慧玩音樂・從五線譜出發，玩出無限可能的音樂課堂</span>
+            <a href="https://tw.news.yahoo.com/%E6%95%99%E8%82%B2%E5%B1%80%E8%A1%A8%E6%8F%9A%E9%AB%98%E9%9B%84%E5%B8%82%E8%97%9D%E8%A1%93%E6%95%99%E8%82%B2%E8%B2%A2%E7%8D%BB%E7%8D%8E-041445076.html" target="_blank" rel="noopener noreferrer" class="award-ribbon">
+              <span class="award-year">111年</span>
+              <span>高雄市藝術教育貢獻獎・教學傑出獎 ↗</span>
+            </a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Five Musical Elements Quick Index Strip -->
+    <div class="elements-strip">
+      <div class="container elements-strip-inner">
+        <a href="#melody" class="el-pill"><strong>旋律</strong><span>Melody · 關於佳慧</span></a>
+        <a href="#form" class="el-pill"><strong>曲式</strong><span>Form · 課程與教案</span></a>
+        <a href="#rhythm" class="el-pill"><strong>節奏</strong><span>Rhythm · 授課與講座</span></a>
+        <a href="#harmony" class="el-pill"><strong>和聲</strong><span>Harmony · 教學隨筆</span></a>
+        <a href="#timbre" class="el-pill"><strong>音色</strong><span>Timbre · 學生展演</span></a>
+      </div>
+    </div>
+
+    <!-- ① MELODY · 旋律：關於佳慧與教學主旋律 -->
+    <section class="section section-tinted" id="melody">
+      <div class="container">
+        <div class="section-header section-header-split reveal">
+          <div>
+            <p class="chapter-label">MELODY · 旋律｜教學主旋律與人物簡介</p>
+            <h2 class="section-title">旋律：關於佳慧與音樂教學主線</h2>
+          </div>
+          <p class="section-intro">
+            「旋律」是一首樂曲最核心的靈魂主線——這裡記錄身為高中音樂科本科教師的洪佳慧，如何以<strong>數位融入</strong>與<strong>課程策略</strong>為底氣，近年延伸至<strong>雙語</strong>與 <strong>SEL</strong> 的教學旅程。
+          </p>
+        </div>
+
+        <div class="editorial-quote-card reveal">
+          <div class="chibi-medallion chibi-lg">
+            <img id="chibiMelody" src="assets/images/chibi-melody.jpg" alt="Q 版洪佳慧老師微笑手捧愛心咖啡杯與樂譜的文藝水彩插畫" loading="lazy" />
+          </div>
+          <blockquote class="editorial-quote" id="editorialQuote">
+            「以學生為本，讓音樂課變得生動迷人——科技、理論、SEL 與雙語都是溫柔的橋樑，陪每個孩子找到與世界對話的聲音。」
+          </blockquote>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-bio reveal">
+            <h3 class="subhead-serif">從音樂科教室出發，把每堂課玩出深度與溫度</h3>
+            <div id="bioParagraphs" class="prose"></div>
+
+            <div class="contact-strip">
+              <span class="mini-label" style="margin:0;">邀約與聯絡信箱</span>
+              <a class="email-pill" id="profileEmailLink" href="mailto:music543543@hchs.kh.edu.tw">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                <span id="profileEmailText">music543543@hchs.kh.edu.tw</span>
+              </a>
+            </div>
+
+            <div class="inline-links-row">
+              <a class="text-link" id="linkK12eaProfile" href="#" target="_blank" rel="noopener noreferrer">國教署數位教學專區 ↗</a>
+              <a class="text-link" id="linkAwardNews" href="#" target="_blank" rel="noopener noreferrer">高雄市藝術教育貢獻獎報導 ↗</a>
+            </div>
+          </div>
+
+          <div class="philosophy-stack reveal" id="philosophyStack">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Structured Credentials & Certifications Grid -->
+        <div class="credentials-section reveal">
+          <div class="credentials-header">
+            <p class="mini-label" style="margin:0;">PROFILE INDEX · 現職、經歷與專業認證</p>
+            <h3 class="subhead-serif" style="margin:0.35rem 0 0;">現職角色、重要經歷與教學認證</h3>
+          </div>
+          <div class="credentials-grid" id="credentialsGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ② FORM · 曲式：「不務正樂」跨領域課程、自製互動網站與公開教案 -->
+    <section class="section" id="form">
+      <div class="container">
+        <div class="section-header section-header-split reveal">
+          <div>
+            <p class="chapter-label">FORM · 曲式｜課程架構與教學設計</p>
+            <h2 class="section-title">不務正樂</h2>
+          </div>
+          <p class="section-intro">
+            「曲式」是音樂作品的骨架與設計巧思——這裡集結佳慧老師最紮實的<strong>跨領域音樂課堂</strong>、親手打造的<strong>互動探究網站</strong>，以及歷年公開於國教署資源平臺的 <strong>18 份完整教案 PDF</strong>（支援站內預覽與下載）。
+          </p>
+        </div>
+
+        <!-- 不務正樂 Column A: Solid Interdisciplinary Courses -->
+        <div class="signature-courses-section reveal" id="signatureCourses">
+          <div class="signature-head">
+            <div class="chibi-lockup">
+              <div class="chibi-medallion chibi-md">
+                <img id="chibiForm" src="assets/images/chibi-form.jpg" alt="Q 版洪佳慧老師手持放大鏡與高音譜記號、身旁圍繞小鯨魚與音符島嶼的跨領域探險插畫" loading="lazy" />
+              </div>
+              <div>
+                <p class="mini-label" style="margin:0;">不務正樂｜INTERDISCIPLINARY PRACTICE</p>
+                <h3 class="subhead-serif" style="margin:0.3rem 0 0;">不務正樂・紮實跨領域課程實踐</h3>
+              </div>
+            </div>
+            <span class="special-docs-note">明明是音樂老師，卻把鯨魚、地震、物理聲學、萬聖夜浪漫派、20 世紀前衛聲響、CLIL 雙語與 AI 都紮實玩進課堂</span>
+          </div>
+          <div class="signature-grid" id="signatureGrid"></div>
+        </div>
+
+        <!-- 不務正樂 Column B: Self-built Interactive Music Inquiry Websites -->
+        <div class="interactive-sites-section reveal" id="interactiveSites">
+          <div class="signature-head">
+            <div>
+              <p class="mini-label" style="margin:0;">不務正樂｜INTERACTIVE MUSIC WEB LABS</p>
+              <h3 class="subhead-serif" style="margin:0.3rem 0 0;">不務正樂・自製課堂互動網站小展間</h3>
+            </div>
+            <span class="special-docs-note">為課堂量身打造的線上音樂探究網站，點選即可直接開啟體驗</span>
+          </div>
+          <div class="interactive-grid" id="interactiveSitesGrid"></div>
+        </div>
+
+        <!-- Public Lesson Archive Heading -->
+        <div class="archive-subhead reveal">
+          <div>
+            <p class="mini-label" style="margin:0;">PUBLIC LESSON ARCHIVE · 2020 — 2026</p>
+            <h3 class="subhead-serif" style="margin:0.3rem 0 0;">歷年公開教案典藏（18 份完整 PDF）</h3>
+          </div>
+          <span class="special-docs-note">彙整自國教署學科資源平臺之音樂應用、數位創作與跨域教案，皆已在地收錄</span>
+        </div>
+
+        <!-- Filter & Search Magazine Bar -->
+        <div class="archive-toolbar reveal">
+          <div class="filter-pills" id="lessonFilters" role="tablist" aria-label="教案主題分類">
+            <button type="button" class="pill active" data-cat="all">全部典藏 <span class="pill-count" data-count="all">18</span></button>
+            <button type="button" class="pill" data-cat="ai-digital">AI 與數位創作 <span class="pill-count" data-count="ai-digital"></span></button>
+            <button type="button" class="pill" data-cat="music-culture">音樂與文化探究 <span class="pill-count" data-count="music-culture"></span></button>
+            <button type="button" class="pill" data-cat="performing-sel">表演藝術與 SEL <span class="pill-count" data-count="performing-sel"></span></button>
+            <button type="button" class="pill" data-cat="ipad-toolkit">iPad 與 ICT 工具箱 <span class="pill-count" data-count="ipad-toolkit"></span></button>
+          </div>
+
+          <div class="toolbar-controls">
+            <div class="search-field">
+              <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input type="search" id="lessonSearch" placeholder="搜尋教案名稱、工具或關鍵字（如 AI、SEL、Keynote）..." aria-label="搜尋教案" />
+            </div>
+
+            <select id="lessonSort" class="sort-select" aria-label="排序方式">
+              <option value="newest">最新發布優先</option>
+              <option value="oldest">年份由早到晚</option>
+              <option value="popular">平臺熱門點閱</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="result-status" id="lessonResultStatus" aria-live="polite"></div>
+
+        <!-- Featured Cover Lesson (shown on unfiltered default view) -->
+        <div id="featuredLessonSlot"></div>
+
+        <!-- Lesson Cards Grid -->
+        <div class="lessons-grid" id="lessonsGrid"></div>
+
+        <!-- Bonus Special Documents Strip -->
+        <div class="special-docs-panel reveal">
+          <div class="special-docs-head">
+            <div>
+              <p class="mini-label">SUPPLEMENT · 特別收錄文件</p>
+              <h3 class="subhead-serif">全國成果發表簡報與講座彙編</h3>
+            </div>
+            <span class="special-docs-note">收錄自國教署公開專頁之 3 份完整 PDF，點擊即可線上預覽或下載</span>
+          </div>
+          <div class="special-docs-grid" id="specialDocsGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ③ RHYTHM · 節奏：公開授課、跨國交流與 70 場講座足跡 -->
+    <section class="section section-tinted" id="rhythm">
+      <div class="container">
+        <div class="section-header section-header-split reveal">
+          <div>
+            <p class="chapter-label">RHYTHM · 節奏｜教學脈動與推廣足跡</p>
+            <h2 class="section-title">節奏：公開授課、跨國交流與全國講座</h2>
+          </div>
+          <p class="section-intro">
+            「節奏」是持續前行的步伐與心跳——從新莊高中音樂教室的公開觀課，到全臺各縣市學校、輔導團、<strong class="country-em">美國</strong>史密森尼學會與<strong class="country-em">新加坡</strong>、<strong class="country-em">澳洲</strong>、<strong class="country-em">馬來西亞</strong>、<strong class="country-em">菲律賓</strong>、<strong class="country-em">越南</strong>的交流足跡。
+          </p>
+        </div>
+
+        <!-- Section Mode Switcher -->
+        <div class="editorial-tabs reveal" role="tablist" aria-label="紀實視圖切換">
+          <button type="button" class="tab-btn active" id="tabEvents" data-tab="events" role="tab" aria-selected="true">
+            公開觀課、重要展演與研習 <span class="tab-badge" id="tabBadgeEvents">42 場</span>
+          </button>
+          <button type="button" class="tab-btn" id="tabLectures" data-tab="lectures" role="tab" aria-selected="false">
+            113–115 學年度全國受邀講座全覽 <span class="tab-badge" id="tabBadgeLectures">70 場</span>
+          </button>
+        </div>
+
+        <!-- Panel 1: Events Timeline -->
+        <div class="tab-panel active" id="panelEvents" role="tabpanel">
+          <div class="subfilter-bar" id="eventFilters">
+            <button type="button" class="chip active" data-ecat="all">全部紀錄</button>
+            <button type="button" class="chip" data-ecat="公開授課">公開授課</button>
+            <button type="button" class="chip" data-ecat="策略聯盟研習">策略聯盟研習</button>
+            <button type="button" class="chip" data-ecat="成果發表">成果發表</button>
+            <button type="button" class="chip" data-ecat="工作坊與交流">工作坊與交流</button>
+            <button type="button" class="chip" data-ecat="校園展演與藝文推廣">校園展演與藝文推廣</button>
+          </div>
+          <div class="timeline-archive" id="eventsTimeline"></div>
+        </div>
+
+        <!-- Panel 2: 113-115 Academic Years Invited Lectures -->
+        <div class="tab-panel" id="panelLectures" role="tabpanel" hidden>
+          <div class="subfilter-bar" id="lectureYearFilters">
+            <button type="button" class="chip active" data-lyear="all">全部學年（70 場）</button>
+            <button type="button" class="chip" data-lyear="115學年度">115 學年度（6 場）</button>
+            <button type="button" class="chip" data-lyear="114學年度">114 學年度（33 場）</button>
+            <button type="button" class="chip" data-lyear="113學年度">113 學年度（31 場）</button>
+          </div>
+
+          <div class="lectures-toolbar">
+            <div class="search-field">
+              <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input type="search" id="lectureSearch" placeholder="篩選學年度、邀請單位或講題（如 NotebookLM、SEL、衛武營、雙語、CLIL）..." aria-label="搜尋受邀講座" />
+            </div>
+            <div class="lectures-actions">
+              <button type="button" class="btn btn-outline btn-sm" id="previewLecturesPdfBtn">預覽 113 列表 PDF</button>
+              <a class="btn btn-primary btn-sm" href="assets/pdfs/doc-113-invited-lectures.pdf" download="洪佳慧老師-113學年度受邀講座列表(33場).pdf">下載 113 PDF</a>
+            </div>
+          </div>
+
+          <div class="result-status" id="lectureResultStatus" aria-live="polite"></div>
+
+          <div class="lectures-table-wrap">
+            <table class="editorial-table">
+              <thead>
+                <tr>
+                  <th style="width: 105px;">學年度</th>
+                  <th style="width: 105px;">日期</th>
+                  <th style="width: 230px;">邀請單位</th>
+                  <th style="width: 80px;">型式</th>
+                  <th>講座主題</th>
+                </tr>
+              </thead>
+              <tbody id="lecturesTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ④ HARMONY · 和聲：受邀專文著作與教學現場隨筆 -->
+    <section class="section" id="harmony">
+      <div class="container">
+        <div class="section-header section-header-split reveal">
+          <div>
+            <p class="chapter-label">HARMONY · 和聲｜期刊專文與教學現場手記</p>
+            <h2 class="section-title">和聲：受邀著作與教學隨筆</h2>
+          </div>
+          <p class="section-intro">
+            「和聲」是不同聲部相遇後產生的豐富共鳴——收錄佳慧老師刊登於<strong>《師友雙月刊》、《高優季報》、《美育雙月刊》與《教育資料與研究》</strong>等期刊之專文與學術發表，以及來自 Facebook（<strong>Sunny Hung</strong>）的第一手課堂反思。
+          </p>
+        </div>
+
+        <!-- Invited Publications & Articles -->
+        <div class="publications-section reveal" id="publications">
+          <div class="signature-head">
+            <div>
+              <p class="mini-label" style="margin:0;">PUBLICATIONS &amp; ARTICLES · 受邀專文與學術發表</p>
+              <h3 class="subhead-serif" style="margin:0.3rem 0 0;">期刊邀稿、研討會論文與學位著作</h3>
+            </div>
+            <span class="special-docs-note">將第一線音樂教學實踐沉澱為可交流共享的文字紀錄</span>
+          </div>
+          <div class="publications-grid" id="publicationsGrid"></div>
+        </div>
+
+        <div class="archive-subhead reveal">
+          <div class="chibi-lockup">
+            <div class="chibi-medallion chibi-sm">
+              <img id="chibiHarmony" src="assets/images/chibi-harmony.jpg" alt="Q 版洪佳慧老師坐在木書桌前伴隨檯燈與書本撰寫教學手記的文藝插畫" loading="lazy" />
+            </div>
+            <div>
+              <p class="mini-label" style="margin:0;">FIELD NOTES · FACEBOOK 教學日常摘錄</p>
+              <h3 class="subhead-serif" style="margin:0.3rem 0 0;">教學現場隨筆與備課金句</h3>
+            </div>
+          </div>
+          <span class="special-docs-note">精選自 Facebook「Sunny Hung」2025–2026 年備課反思</span>
+        </div>
+
+        <div class="notes-grid" id="fieldNotesGrid"></div>
+
+        <div class="notes-footer reveal">
+          <a class="btn btn-outline" href="https://www.facebook.com/sunny.hung3/" target="_blank" rel="noopener noreferrer">
+            <span>前往 Facebook「Sunny Hung」閱讀更多教學日常 ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ⑤ TIMBRE · 音色：學生作品展演 × 雙 YouTube 頻道 -->
+    <section class="section section-tinted" id="timbre">
+      <div class="container">
+        <div class="section-header section-header-split reveal">
+          <div>
+            <p class="chapter-label">TIMBRE · 音色｜學生作品展演與專屬頻道</p>
+            <h2 class="section-title">音色：學生作品展演 × 雙 YouTube 頻道</h2>
+          </div>
+          <p class="section-intro">
+            「音色」決定每一個聲音獨一無二的辨識度——歡迎走進記錄學生青春創作的<strong>「辛茵月的音悅客」</strong>，以及專為教師夥伴打造的數位 AI 教學頻道<strong>「吼~加減會一點」</strong>。
+          </p>
+        </div>
+
+        <!-- Editorial Channel Spotlight Spread (Dual YouTube Channels) -->
+        <div class="youtube-spread reveal">
+          <div class="youtube-art">
+            <img src="assets/images/showcase-editorial.jpg" alt="黑膠唱片、耳機、電影場記板與聲波線條的文藝插畫" loading="lazy" />
+          </div>
+          <div class="youtube-card-body">
+            <p class="mini-label">STUDENT WORKS &amp; PERFORMANCES · 學生作品與展演頻道</p>
+            <h3 class="yt-channel-title">辛茵月的音悅客</h3>
+            <p class="yt-handle">以 “New Music” 為名的創意音樂課堂・學生作品與展演典藏</p>
+            <p class="yt-desc">
+              收錄歷年高中音樂課堂的學生原創作品、舞台展演、校歌大變裝、BandLab 數位編曲與影音創作紀錄——每一支影片都是孩子們在課堂裡發光發熱的青春見證。
+            </p>
+            <aside class="alias-story">
+              <span class="alias-story-label">藝名小故事 · WHY “NEW MUSIC”？</span>
+              <p>當年佳慧老師的音樂課就充滿各種創意與探究，和大家印象中的傳統音樂課很不一樣；為了在 Facebook 區隔公私生活，便巧取英文 <strong>“New Music”</strong> 的中文諧音，化名為<strong>「辛茵月」老師</strong>——2013 年成立學生專屬 FB 社團、2019 年開啟「辛茵月的音悅客」YouTube 頻道，一路典藏屬於新世代的音樂風景。</p>
+            </aside>
+            <div class="yt-actions">
+              <a class="btn btn-primary" href="https://www.youtube.com/channel/UCU6Lo3SMNnBfZsYPgE282jA" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.2 31.2 0 0 0 24 12a31.2 31.2 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
+                <span>前往「辛茵月的音悅客」看學生作品</span>
+              </a>
+              <a class="btn btn-outline" href="https://www.youtube.com/playlist?list=PLr46048mcRDNRQA7BePwdoZZZqNhAOq1m" target="_blank" rel="noopener noreferrer">
+                <span>公開授課實錄清單 ↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Secondary YouTube Channel Banner: Teacher Digital AI Channel -->
+        <div class="channel-secondary-bar reveal">
+          <div class="chibi-lockup channel-secondary-lead">
+            <div class="chibi-medallion chibi-md">
+              <img id="chibiTimbre" src="assets/images/chibi-timbre.jpg" alt="Q 版洪佳慧老師手持 iPad 平板與觸控筆、身旁圍繞 AI 星芒與靈感燈泡的數位教學插畫" loading="lazy" />
+            </div>
+            <div>
+              <p class="mini-label" style="margin:0 0 0.25rem;">DIGITAL &amp; AI TOOLKIT CHANNEL · 數位與 AI 工具教學頻道</p>
+              <h4 class="subhead-serif" style="margin:0 0 0.3rem;">吼~加減會一點（@洪洪music）</h4>
+              <p style="margin:0;font-size:0.9rem;color:var(--ink-secondary);">
+                專為教育現場夥伴打造的數位與 AI 工具教學頻道！以輕鬆好懂的實作示範，分享最貼近課堂的數位工具與生成式 AI 應用技巧。
+              </p>
+            </div>
+          </div>
+          <a class="btn btn-outline" href="https://www.youtube.com/channel/UCVsf3iRmAOjmFaAOouuV27Q" target="_blank" rel="noopener noreferrer">
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.2 31.2 0 0 0 0 12a31.2 31.2 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.2 31.2 0 0 0 24 12a31.2 31.2 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
+            <span>前往「吼~加減會一點」學數位 AI ↗</span>
+          </a>
+        </div>
+
+        <!-- Curated Video Gallery -->
+        <div class="video-section-head reveal">
+          <h3 class="subhead-serif">精選課堂實錄與研習影音</h3>
+          <span class="video-hint">點擊卡片可於站內直接播放或前往 YouTube 觀看完整畫質</span>
+        </div>
+        <div class="video-grid" id="videoGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Magazine Colophon / Footer -->
+  <footer class="colophon" id="contact">
+    <div class="container">
+      <div class="colophon-grid">
+        <div class="colophon-brand">
+          <p class="chapter-label">CODA · 尾聲與授權說明</p>
+          <h2 class="colophon-title">慧玩音樂｜樂玩樂有感</h2>
+          <p class="colophon-desc">
+            高雄市立新莊高級中學音樂科教師洪佳慧（洪洪）個人教學作品集。站內收錄跨領域音樂實踐、自製課堂互動網站、公開教案 PDF（多數採創用 CC 姓名標示—非商業性—相同方式分享授權）與全國講座紀實，歡迎教育現場夥伴於註明出處後教學交流使用。
+          </p>
+        </div>
+
+        <div class="colophon-links">
+          <h3 class="mini-label">音樂要素導覽 · INDEX</h3>
+          <ul>
+            <li><a href="#melody">旋律 Melody｜關於佳慧</a></li>
+            <li><a href="#form">曲式 Form｜不務正樂與 18 份教案</a></li>
+            <li><a href="#rhythm">節奏 Rhythm｜42 筆實踐與 70 場講座</a></li>
+            <li><a href="#harmony">和聲 Harmony｜受邀著作與教學隨筆</a></li>
+            <li><a href="#timbre">音色 Timbre｜學生展演與雙頻道</a></li>
+          </ul>
+        </div>
+
+        <div class="colophon-links">
+          <h3 class="mini-label">聯絡與外部連結 · LINKS</h3>
+          <ul>
+            <li><a href="mailto:music543543@hchs.kh.edu.tw">Email：music543543@hchs.kh.edu.tw</a></li>
+            <li><a href="https://www.facebook.com/sunny.hung3/" target="_blank" rel="noopener noreferrer">Facebook 教學手記「Sunny Hung」 ↗</a></li>
+            <li><a href="https://www.youtube.com/channel/UCU6Lo3SMNnBfZsYPgE282jA" target="_blank" rel="noopener noreferrer">學生作品頻道「辛茵月的音悅客」 ↗</a></li>
+            <li><a href="https://www.youtube.com/channel/UCVsf3iRmAOjmFaAOouuV27Q" target="_blank" rel="noopener noreferrer">數位 AI 頻道「吼~加減會一點」 ↗</a></li>
+            <li><a href="https://ghresource.k12ea.gov.tw/nss/p/Resources?cga022_kw=%E6%B4%AA%E4%BD%B3%E6%85%A7" target="_blank" rel="noopener noreferrer">國教署公開教學資源庫 ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="colophon-bottom">
+        <span>© 洪佳慧（高雄市立新莊高級中學 音樂科教師／秘書）· 慧玩音樂 PLAY BY HEART</span>
+        <span>樂玩樂有感｜全站支援離線開啟與靜態網頁部署</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Editorial Lesson / PDF Reader Modal -->
+  <div class="modal-backdrop" id="readerModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-sheet">
+      <div class="modal-topbar">
+        <span class="modal-eyebrow" id="modalEyebrow">LESSON ARCHIVE</span>
+        <button type="button" class="modal-close" id="modalClose" aria-label="關閉視窗">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Video Lightbox Modal -->
+  <div class="modal-backdrop" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle" hidden>
+    <div class="modal-sheet modal-video-sheet">
+      <div class="modal-topbar">
+        <span class="modal-eyebrow" id="videoModalTitle">影音播放</span>
+        <button type="button" class="modal-close" id="videoModalClose" aria-label="關閉影片">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="video-modal-content" id="videoModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Local fallback data for seamless file:// AND http:// usage -->
+  <script src="data/portfolio-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
