@@ -49,7 +49,7 @@
   async function loadData() {
     if (window.location.protocol !== "file:") {
       try {
-        const res = await fetch("data/portfolio.json?v=20261228b", { cache: "no-cache" });
+        const res = await fetch("data/portfolio.json?v=20261228c", { cache: "no-cache" });
         if (res.ok) {
           DATA = await res.json();
           return DATA;
@@ -77,6 +77,7 @@
       const avatarMap = [
         ["#chibiMelody", profile.chibiAvatars.melody],
         ["#chibiForm", profile.chibiAvatars.form],
+        ["#chibiRhythm", profile.chibiAvatars.rhythm],
         ["#chibiHarmony", profile.chibiAvatars.harmony],
         ["#chibiTimbre", profile.chibiAvatars.timbre]
       ];

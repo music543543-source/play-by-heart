@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;600;700;900&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/style.css?v=20261228" />
+  <link rel="stylesheet" href="css/style.css?v=20261228c" />
 </head>
 <body>
   <!-- Subtle editorial paper texture -->
@@ -193,7 +193,7 @@
         <div class="section-header section-header-split reveal">
           <div>
             <p class="chapter-label">FORM · 曲式｜課程架構與教學設計</p>
-            <h2 class="section-title">不務正樂</h2>
+            <h2 class="section-title">不務正樂：跨領域課程與教案典藏</h2>
           </div>
           <p class="section-intro">
             「曲式」是音樂作品的骨架與設計巧思——這裡集結佳慧老師最紮實的<strong>跨領域音樂課堂</strong>、親手打造的<strong>互動探究網站</strong>，以及歷年公開於國教署資源平臺的 <strong>18 份完整教案 PDF</strong>（支援站內預覽與下載）。
@@ -300,9 +300,14 @@
         <!-- SEL & Music Healing Featured Showcase -->
         <div class="sel-showcase-section reveal" id="selShowcase">
           <div class="signature-head">
-            <div>
-              <p class="mini-label" style="margin:0;">RECENT FOCUS · SEL × 音樂療癒專題實踐</p>
-              <h3 class="subhead-serif" style="margin:0.3rem 0 0;">SEL 社會情緒學習與音樂療癒・代表工作坊精選</h3>
+            <div class="chibi-lockup">
+              <div class="chibi-medallion chibi-md">
+                <img id="chibiRhythm" src="assets/images/chibi-rhythm.jpg" alt="Q 版洪佳慧老師手持麥克風與溫暖愛心地球、身旁圍繞音符的受邀分享與 SEL 推廣插畫" loading="lazy" />
+              </div>
+              <div>
+                <p class="mini-label" style="margin:0;">RECENT FOCUS · SEL × 音樂療癒專題實踐</p>
+                <h3 class="subhead-serif" style="margin:0.3rem 0 0;">SEL 社會情緒學習與音樂療癒・代表工作坊精選</h3>
+              </div>
             </div>
             <span class="special-docs-note">從衛武營、高師大 USR、高師大與中山大學史懷哲計畫到國教輔導團，以音樂、繪本、心理學與 AI 自製互動檢測打造有感的 SEL 與師培實踐</span>
           </div>
@@ -312,10 +317,13 @@
         <!-- Section Mode Switcher -->
         <div class="editorial-tabs reveal" role="tablist" aria-label="紀實視圖切換">
           <button type="button" class="tab-btn active" id="tabEvents" data-tab="events" role="tab" aria-selected="true">
-            公開觀課、重要展演與研習 <span class="tab-badge" id="tabBadgeEvents">47 場</span>
+            <span class="tab-label">公開觀課、重要展演與研習</span>
+            <span class="tab-badge" id="tabBadgeEvents">47 場</span>
           </button>
-          <button type="button" class="tab-btn" id="tabLectures" data-tab="lectures" role="tab" aria-selected="false">
-            113–115 學年度全國受邀講座全覽 <span class="tab-badge" id="tabBadgeLectures">70 場</span>
+          <button type="button" class="tab-btn tab-btn-lectures" id="tabLectures" data-tab="lectures" role="tab" aria-selected="false">
+            <span class="tab-label">113–115 學年度全國受邀講座全覽</span>
+            <span class="tab-badge" id="tabBadgeLectures">70 場</span>
+            <span class="tab-cta-hint" aria-hidden="true">點擊檢視 ▸</span>
           </button>
         </div>
 
@@ -385,9 +393,14 @@
         <!-- Invited Publications & Articles -->
         <div class="publications-section reveal" id="publications">
           <div class="signature-head">
-            <div>
-              <p class="mini-label" style="margin:0;">PUBLICATIONS, TEXTBOOKS &amp; ARTICLES · 教科書合著、受邀專文與學術發表</p>
-              <h3 class="subhead-serif" style="margin:0.3rem 0 0;">期刊邀稿、研討會論文與學位著作</h3>
+            <div class="chibi-lockup">
+              <div class="chibi-medallion chibi-md">
+                <img id="chibiHarmony" src="assets/images/chibi-harmony.jpg" alt="Q 版洪佳慧老師坐在木書桌前伴隨檯燈與書本撰寫教學手記的文藝插畫" loading="lazy" />
+              </div>
+              <div>
+                <p class="mini-label" style="margin:0;">PUBLICATIONS, TEXTBOOKS &amp; ARTICLES · 教科書合著、受邀專文與學術發表</p>
+                <h3 class="subhead-serif" style="margin:0.3rem 0 0;">期刊邀稿、研討會論文與學位著作</h3>
+              </div>
             </div>
             <span class="special-docs-note">將第一線音樂教學實踐沉澱為可交流共享的文字紀錄</span>
           </div>
@@ -395,14 +408,9 @@
         </div>
 
         <div class="archive-subhead reveal">
-          <div class="chibi-lockup">
-            <div class="chibi-medallion chibi-sm">
-              <img id="chibiHarmony" src="assets/images/chibi-harmony.jpg" alt="Q 版洪佳慧老師坐在木書桌前伴隨檯燈與書本撰寫教學手記的文藝插畫" loading="lazy" />
-            </div>
-            <div>
-              <p class="mini-label" style="margin:0;">FIELD NOTES · FACEBOOK 教學日常摘錄</p>
-              <h3 class="subhead-serif" style="margin:0.3rem 0 0;">教學現場隨筆與備課金句</h3>
-            </div>
+          <div>
+            <p class="mini-label" style="margin:0;">FIELD NOTES · FACEBOOK 教學日常摘錄</p>
+            <h3 class="subhead-serif" style="margin:0.3rem 0 0;">教學現場隨筆與備課金句</h3>
           </div>
           <span class="special-docs-note">精選自 Facebook「Sunny Hung」2025–2026 年備課反思</span>
         </div>
@@ -554,7 +562,7 @@
   </div>
 
   <!-- Local fallback data for seamless file:// AND http:// usage -->
-  <script src="data/portfolio-data.js?v=20261228b"></script>
-  <script src="js/app.js?v=20261228b"></script>
+  <script src="data/portfolio-data.js?v=20261228c"></script>
+  <script src="js/app.js?v=20261228c"></script>
 </body>
 </html>
