@@ -290,11 +290,11 @@
     },
     {
       "id": "site-gemini-artist-mbti",
-      "badge": "Gemini Canvas・藝術性格測驗",
-      "title": "藝術家 MBTI 性格測驗",
-      "subtitle": "結合藝術創作特質與 MBTI 光譜的互動體驗",
-      "description": "運用 Gemini Canvas 打造之藝術領域性格互動測驗，透過生活化情境提問帶領學習者探索自己的藝術性格與創作視角，並於 115 夢 N 全國工作坊示範教師如何用 AI 零門檻開發專屬課堂互動網頁。",
-      "url": "https://share.gemini.google/Ozn9mB0Rtuzd",
+      "badge": "Gemini Canvas・藝術家 MBTI 測驗",
+      "title": "藝術家 MBTI 性格測驗（視覺藝術教師專屬）",
+      "subtitle": "20 道教學現場情境 × 16 位課本代表藝術家",
+      "description": "運用 Gemini Canvas 打造之藝術領域性格互動測驗，從備課社群、媒材引導到評量風格 20 題情境切入，配對蒙德里安、畢卡索、陳進、安藤忠雄等 16 位藝術家風格與課本出處，曾於 115 夢 N 全國工作坊實作示範。",
+      "url": "https://music543543-source.github.io/artist-mbti/",
       "cta": "體驗藝術家 MBTI 測驗"
     }
   ],
