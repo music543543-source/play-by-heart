@@ -172,6 +172,8 @@ window.PORTFOLIO_DATA = {
       "tags": ["8 學科 11 師共備", "Suno AI 轉化", "海洋永續", "三國校長觀課", "多家媒體報導"],
       "links": [
         { "label": "體驗鯨歌互動網站", "url": "https://music543543-source.github.io/whale-song/", "primary": true },
+        { "label": "自由時報報導", "url": "https://news.ltn.com.tw/news/life/breakingnews/5683368" },
+        { "label": "中時新聞網報導", "url": "https://www.chinatimes.com/realtimenews/20261225002801-260421" },
         { "label": "Facebook 現場紀實", "url": "https://www.facebook.com/share/p/1AKdHKg7Nd/" },
         { "label": "今傳媒報導", "url": "https://www.twjinmedia.com/uncategorized/%E6%96%B0%E8%8E%8A%E9%AB%98%E4%B8%AD%E4%BB%A5ai%E4%B8%B2%E8%81%AF%E9%9F%B3%E6%A8%82%E8%88%87%E6%B5%B7%E6%B4%8B%E6%B0%B8%E7%BA%8C%E3%80%80%E5%9C%8B%E9%9A%9B%E6%95%99%E8%82%B2%E5%A4%A5%E4%BC%B4%E5%85%A5/" },
         { "label": "鳳鳴新聞報導", "url": "https://www.fengmin.com.tw/news_detail.php?NewsID=16940" },
@@ -872,6 +874,8 @@ window.PORTFOLIO_DATA = {
       "title": "跨領域特色課程「永續『鯨』探號」音樂模組《深海迴聲》公開觀摩（獲多家媒體報導）",
       "detail": "8 學科 11 位教師跨域共備，洪佳慧老師執教音樂模組《深海迴聲》，迎接新加坡維多利亞中學、澳洲墨爾本 Haileybury 中學及馬來西亞檳城鍾靈獨立中學三國校長入班觀課，獲多家媒體報導肯定。",
       "links": [
+        { "label": "自由時報報導", "url": "https://news.ltn.com.tw/news/life/breakingnews/5683368" },
+        { "label": "中時新聞網報導", "url": "https://www.chinatimes.com/realtimenews/20261225002801-260421" },
         { "label": "Facebook 紀實貼文", "url": "https://www.facebook.com/share/p/1AKdHKg7Nd/" },
         { "label": "鳳鳴新聞報導", "url": "https://www.fengmin.com.tw/news_detail.php?NewsID=16940" },
         { "label": "地方專文報導", "url": "https://chincl.com.tw/news_detail.php?NewsID=2507" },
