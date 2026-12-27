@@ -1219,6 +1219,90 @@ button, input, select {
   flex-grow: 1;
 }
 
+/* ==========================================================================
+   SEL & Music Healing Featured Showcase (Rhythm Section)
+   ========================================================================== */
+.sel-showcase-section {
+  margin-bottom: 2.6rem;
+  padding: 2rem 2.2rem;
+  background: var(--paper-card);
+  border: 1px solid var(--rule-strong);
+  border-top: 3px solid var(--ochre);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-card);
+}
+
+.sel-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.35rem;
+}
+
+.sel-card {
+  background: var(--paper-bg);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sm);
+  padding: 1.45rem 1.55rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.58rem;
+  transition: transform 0.25s var(--ease), border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+}
+
+.sel-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--ochre);
+  box-shadow: var(--shadow-soft);
+}
+
+.sel-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+}
+
+.sel-date {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-muted);
+}
+
+.sel-host {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--terracotta-dark);
+  margin: 0;
+}
+
+.sel-title {
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--ink-primary);
+  margin: 0;
+}
+
+.sel-desc {
+  font-size: 0.87rem;
+  line-height: 1.76;
+  color: var(--ink-secondary);
+  margin: 0;
+  flex-grow: 1;
+}
+
+.sel-actions {
+  margin-top: 0.35rem;
+  padding-top: 0.7rem;
+  border-top: 1px solid var(--rule);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
 .archive-subhead {
   display: flex;
   flex-wrap: wrap;
@@ -2543,7 +2627,8 @@ button, input, select {
   }
 
   .signature-grid,
-  .interactive-grid {
+  .interactive-grid,
+  .sel-grid {
     grid-template-columns: 1fr;
   }
 
@@ -2608,6 +2693,7 @@ button, input, select {
   .video-grid,
   .signature-grid,
   .interactive-grid,
+  .sel-grid,
   .journey-grid,
   .credentials-grid,
   .colophon-grid {

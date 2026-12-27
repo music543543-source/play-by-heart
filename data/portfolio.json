@@ -235,7 +235,7 @@
       "badge": "互動地圖・爵士音樂史",
       "title": "爵士時光地圖（JAZZ LAB）",
       "subtitle": "從地理脈絡與流派演進聽見爵士樂的靈魂",
-      "description": "結合地圖導覽與流派聆聽的互動數位教材，帶領高中生從紐奧良一路穿梭各時代爵士重鎮與風格轉折，搭配《爵士時光錄音室》互動遊戲深化音樂史理解。",
+      "description": "結合地圖導覽與流派聆聽的互動數位教材，帶領高中生從美國紐奧良一路穿梭各時代爵士重鎮與風格轉折，搭配《爵士時光錄音室》互動遊戲深化音樂史理解。",
       "url": "https://sunny-jazz-lab-26.music543543.chatgpt.site/",
       "cta": "開啟爵士時光地圖",
       "extraLink": {
@@ -260,6 +260,103 @@
       "description": "為 115-1 雙語公開觀課《20 世紀的聲音實驗室》開發的互動探究網站，讓學生在八座特色音樂島嶼間自由航行，用英文精準描繪五大音樂創新流派的聲響特質。",
       "url": "https://music543543-source.github.io/20th-century-sound-islands/",
       "cta": "探索八座音樂島嶼"
+    },
+    {
+      "id": "site-heartbeat-mbti",
+      "badge": "音樂療癒・MBTI 音樂光譜",
+      "title": "心靈節拍：MBTI 音樂光譜測驗",
+      "subtitle": "Peter J. Rentfrow M.U.S.I.C. 模型 × 性格自我探索",
+      "description": "為高雄市國教輔導團（國中團）《弦外之音》音樂療癒工作坊歷經 12 版迭代自製之互動測驗，結合英國學者 Peter J. Rentfrow「M.U.S.I.C. 音樂偏好模型」與 MBTI 光譜，帶領學習者聽見自己的心靈頻率。",
+      "url": "https://wetheclass.my.canva.site/114-6-15-musicmbti",
+      "cta": "體驗心靈節拍測驗"
+    },
+    {
+      "id": "site-nknu-sel-500",
+      "badge": "SEL 互動網站・繪本 × 薩提爾",
+      "title": "學習有光：五百羅漢 SEL 探索網站",
+      "subtitle": "定心頌缽 × Pass 權宣告 × 羅漢存量儀表板",
+      "description": "為高師大師培 USR《情緒有感，學習有光》SEL 創意課親手打造之手機優先互動網頁，融入繪本《五百羅漢交通平安》故事微光、薩提爾姿態壓力檢核、急救配方與感恩心光存摺。",
+      "url": "https://music543543-source.github.io/nknu-sel-500/",
+      "cta": "開啟 SEL 探索網站"
+    },
+    {
+      "id": "site-gemini-canvas-lab",
+      "badge": "Gemini Canvas・3D 聲學 × 互動測驗",
+      "title": "泛音列與聲波物理 3D 互動動畫",
+      "subtitle": "Gemini Canvas 零門檻打造抽象概念視覺化",
+      "description": "運用 Gemini Canvas 開發之音樂聲學互動網頁，將泛音列與聲波震動化為可即時操控的 3D 視覺模型，並於 115 夢 N 全國工作坊同場示範 Gemini Canvas《藝術家 MBTI 性格測驗》等互動工具製作心法。",
+      "url": "https://share.gemini.google/Ga9TlVaZlKLF",
+      "cta": "開啟 3D 聲波動畫",
+      "extraLink": {
+        "label": "藝術家 MBTI 測驗",
+        "url": "https://share.gemini.google/Ozn9mB0Rtuzd"
+      }
+    }
+  ],
+  "selWorkshops": [
+    {
+      "id": "sel-nknu-usr",
+      "date": "2026/11/10",
+      "host": "國立高雄師範大學 師培 USR 計畫",
+      "badge": "繪本 × 薩提爾 × 自製網站",
+      "title": "《情緒有感，學習有光：一堂從自己出發的 SEL 創意課》",
+      "summary": "以劉旭恭繪本《五百羅漢交通平安》串聯 CASEL 五大核心能力、薩提爾冰山與情緒 ABC，搭配親手開發的《五百羅漢 SEL 探索網站》（含定心頌缽、Pass 權宣告、羅漢存量儀表板與感恩心光存摺），在 180 分鐘內引導師資生與教師從自我照顧走向微教案共創。",
+      "tags": ["CASEL 五大核心", "薩提爾冰山", "定心頌缽與 Pass 權"],
+      "links": [
+        { "label": "體驗《學習有光》網站", "url": "https://music543543-source.github.io/nknu-sel-500/", "primary": true }
+      ]
+    },
+    {
+      "id": "sel-weiwuying",
+      "date": "2026/03/29",
+      "host": "衛武營國家藝術文化中心 讀劇計畫",
+      "badge": "劇場 × Gemini Canvas 測驗",
+      "title": "《讀劇計畫 SEL 工作坊：邁向「有感」的 SEL 實踐》",
+      "summary": "直擊分組躺分、冷場與排練衝突等教學痛點，整合 1-2-4-All、SAFE 準則、Yoder 10 項教學實踐、鑽石分層（Diamond Ranking）、代幣策略與觀察員制度，並專為工作坊開發 Gemini Canvas《讀劇劇場 SEL 超能力檢測》線上互動 Check-in。",
+      "tags": ["鑽石分層", "代幣與觀察員", "Gemini Canvas 檢測"],
+      "links": []
+    },
+    {
+      "id": "sel-overtones",
+      "date": "2025/06/14 ＆ 08/16",
+      "host": "高雄市國教輔導團（國中團／初任教師）",
+      "badge": "音樂療癒 × 心理學跨域",
+      "title": "《弦外之音：音樂療育與自我對話》＆《Let's SEL 聽覺篇》",
+      "summary": "結合對位室內樂團五版〈望春風〉、腦波夾帶與《Weightless》聽覺實驗、Otto Scharmer「聆聽四層次」、周哈里窗與自製《心靈節拍：MBTI 音樂光譜測驗》，為現場教師打造一場融合音樂、認知心理與溫柔覺察的心靈 SPA。",
+      "tags": ["M.U.S.I.C. 模型", "周哈里窗", "聆聽四層次"],
+      "links": [
+        { "label": "體驗《心靈節拍》測驗", "url": "https://wetheclass.my.canva.site/114-6-15-musicmbti", "primary": true }
+      ]
+    },
+    {
+      "id": "sel-alliance",
+      "date": "2026/01/10",
+      "host": "綜合活動領域 × 藝術生活策略聯盟",
+      "badge": "全國進階研習・教學痛點解方",
+      "title": "《SEL 社會情緒學習進階課程：從教學痛點找到課堂新動能》",
+      "summary": "呼應 Durlak (2011) 與 Yoder (2014) 實證研究，系統拆解「代幣策略（確保發言量的平等）」與「觀察員制度（聚焦社會互動的質與觀點採擇）」，並搭配線上《SEL 教學風格檢測》，協助全國高中教師把 SEL 理念轉化為具體課堂行動。",
+      "tags": ["SAFE 準則", "10 項教學實踐", "SEL 教學風格檢測"],
+      "links": []
+    },
+    {
+      "id": "sel-schweitzer",
+      "date": "2025/06/23 ＆ 2026/06/29",
+      "host": "國立高雄師範大學 史懷哲計畫",
+      "badge": "連續兩年受邀・營隊 SEL",
+      "title": "《從接住情緒到帶動團隊：營隊中的 SEL 活動設計》",
+      "summary": "連續兩年受邀培訓高師大史懷哲偏鄉服務隊輔（Support. Empower. Learn.），從「把問題解決句改成接住句」的同理語言練習切入，結合 KWL 暖身與營隊排擠、合作衝突實境案例演練，培養準教師先接住情緒再引導團隊的現場力。",
+      "tags": ["接住句同理練習", "營隊衝突演練", "Support·Empower·Learn"],
+      "links": []
+    },
+    {
+      "id": "sel-breaking-nsysu",
+      "date": "2025/09/09 ＆ 2026/05/06",
+      "host": "藝術生活學科中心 × 國立中山大學師培中心",
+      "badge": "課堂實作 × 師資培育",
+      "title": "《破框而出》性別 × SEL 全國工作坊 ＆ 音樂教材教法 SEL",
+      "summary": "一面透過全國實體工作坊與線上發表推廣《破框而出》性別平權與 SEL 課堂實踐，一面在國立中山大學師培中心音樂專長教材教法課中結合 CASEL 與 Jonathan Haidt 心理洞見，將社會情緒素養深植於未來高中音樂教師的課程視野。",
+      "tags": ["性別平權 × SEL", "師培教材教法", "全人藝術課堂"],
+      "links": []
     }
   ],
   "lessons": [
@@ -783,8 +880,9 @@
       "category": "全國工作坊",
       "host": "國立高雄師範大學 師資培育與就業輔導處（USR 計畫）",
       "title": "師培 USR 計畫增能工作坊《情緒有感，學習有光：一堂從自己出發的 SEL 創意課》",
-      "detail": "於國立高雄師範大學和平校區行政大樓主講 3 小時實體工作坊，帶領師資生與在職教師實踐溫暖有感的社會情緒學習（SEL）創意課堂。",
+      "detail": "於國立高雄師範大學和平校區行政大樓主講 3 小時實體工作坊，結合繪本《五百羅漢交通平安》、薩提爾冰山與親手開發的《五百羅漢 SEL 探索網站》，帶領師資生與在職教師實踐溫暖有感的社會情緒學習（SEL）創意課堂。",
       "links": [
+        { "label": "體驗《學習有光》探索網站", "url": "https://music543543-source.github.io/nknu-sel-500/" },
         { "label": "高師大官方公告", "url": "https://sso.nknu.edu.tw/News/lastNews.aspx?UNID=0F891E856BDB6B0020CD33139A91D65ED78EBB65" }
       ]
     },
@@ -804,6 +902,15 @@
       "host": "藝術生活學科中心・2026 國際藝術教育交流論壇",
       "title": "International Arts Education Exchange Forum 2026《AI 打開藝術學習的 N 種可能》",
       "detail": "代表高雄市立新莊高中與藝術生活學科中心發表「The Many Ways AI Can Open Up the Arts Classroom」，提出 AI 融入藝術教育的 ARTS 準則框架。",
+      "links": []
+    },
+    {
+      "year": 2026,
+      "date": "2026/06/29",
+      "category": "專題研習",
+      "host": "國立高雄師範大學 史懷哲計畫",
+      "title": "高師大史懷哲計畫 SEL 培訓《從接住情緒到帶動團隊：營隊中的 SEL 活動設計》",
+      "detail": "連續兩年（114、115 年）受邀培訓高師大史懷哲偏鄉服務隊輔，從「把問題解決句改成接住句」的同理對話練習、KWL 暖身到營隊排擠與衝突情境演練，帶領準教師練習在真實活動現場接住孩子的情緒。",
       "links": []
     },
     {
@@ -840,6 +947,15 @@
         { "label": "官方紀錄", "url": "https://ghresource.k12ea.gov.tw/nss/main/freeze/5a9759adef37531ea27bf1b0/2VhDrCw7715/69e874378e03f00c12dd3a14" },
         { "label": "活動相簿", "url": "https://www.facebook.com/media/set?vanity=artsandlife&set=a.1545601920909383" }
       ]
+    },
+    {
+      "year": 2026,
+      "date": "2026/03/29",
+      "category": "全國工作坊",
+      "host": "衛武營國家藝術文化中心（讀劇計畫）",
+      "title": "衛武營讀劇計畫「社會情緒學習」工作坊《邁向「有感」的 SEL 實踐》",
+      "detail": "針對讀劇與分組教學痛點，整合 1-2-4-All、SAFE 準則、Yoder 10 項教學實踐、鑽石分層（Diamond Ranking）、代幣策略與觀察員制度，並自製 Gemini Canvas《讀劇劇場 SEL 超能力檢測》線上互動 Check-in。",
+      "links": []
     },
     {
       "year": 2026,
@@ -891,6 +1007,15 @@
     },
     {
       "year": 2025,
+      "date": "2025/08/16",
+      "category": "專題研習",
+      "host": "高雄市教育局十二年國教輔導團（初任教師研習）",
+      "title": "《Let's SEL——班級經營的 Win-Win 策略（聽覺篇）》",
+      "detail": "結合馬斯洛需求理論、認知心理學、Otto Scharmer「聆聽四層次（下載、事實、同理、生成）」與 Podcast 故事共讀，引導初任教師以溫柔傾聽與音樂性格探索建立正向師生關係。",
+      "links": []
+    },
+    {
+      "year": 2025,
       "date": "2025/07/20",
       "category": "跨國交流",
       "host": "越南胡志明市丁善理紀念中學（跨國課程設計工作坊）",
@@ -908,6 +1033,17 @@
       "links": [
         { "label": "課程錄影", "url": "https://drive.google.com/file/d/1SfblmgJI0tJ6lVxpVgE4bwoVa7pIi13K/view?usp=sharing" },
         { "label": "官方紀錄", "url": "https://ghresource.k12ea.gov.tw/nss/main/freeze/5a9759adef37531ea27bf1b0/iUGg8iq5311/685b95c16970ed526f6ccbb7" }
+      ]
+    },
+    {
+      "year": 2025,
+      "date": "2025/06/14",
+      "category": "專題研習",
+      "host": "高雄市十二年國教輔導團（國中團）",
+      "title": "音樂療癒與自我對話實踐工作坊《弦外之音 × 心靈節拍》",
+      "detail": "以「一場獻給現場教師的心靈 SPA」為主軸，串聯腦波夾帶與英國 Marconi Union《Weightless》、對位室內樂團五版〈望春風〉、Peter J. Rentfrow「M.U.S.I.C. 音樂偏好模型」、周哈里窗與自製《心靈節拍：MBTI 音樂光譜測驗》，帶領教師透過音樂與心理學展開溫柔對話。",
+      "links": [
+        { "label": "體驗《心靈節拍》MBTI 測驗", "url": "https://wetheclass.my.canva.site/114-6-15-musicmbti" }
       ]
     },
     {

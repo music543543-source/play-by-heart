@@ -360,9 +360,9 @@
         (s) => `
         <article class="interactive-card">
           <span class="badge-editorial badge-sage" style="align-self:flex-start;">${escapeHtml(s.badge)}</span>
-          <h4 class="interactive-title">${escapeHtml(s.title)}</h4>
-          <p class="interactive-sub">${escapeHtml(s.subtitle)}</p>
-          <p class="interactive-desc">${escapeHtml(s.description)}</p>
+          <h4 class="interactive-title">${formatText(s.title)}</h4>
+          <p class="interactive-sub">${formatText(s.subtitle)}</p>
+          <p class="interactive-desc">${formatText(s.description)}</p>
           <div class="signature-actions" style="border-top-style:solid;">
             <a class="btn btn-primary btn-sm" href="${escapeHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(s.cta || "開啟網站")} ↗</a>
             ${
@@ -371,6 +371,44 @@
                 : ""
             }
           </div>
+        </article>`
+      )
+      .join("");
+  }
+
+  function renderSelWorkshops(items) {
+    const el = $("#selWorkshopsGrid");
+    if (!el || !Array.isArray(items)) return;
+    el.innerHTML = items
+      .map(
+        (w) => `
+        <article class="sel-card">
+          <div class="sel-card-top">
+            <span class="badge-editorial badge-ochre">${escapeHtml(w.badge)}</span>
+            <span class="sel-date">${escapeHtml(w.date)}</span>
+          </div>
+          <p class="sel-host">${formatText(w.host)}</p>
+          <h4 class="sel-title">${formatText(w.title)}</h4>
+          <p class="sel-desc">${formatText(w.summary)}</p>
+          ${
+            Array.isArray(w.tags) && w.tags.length > 0
+              ? `<div class="keyword-tags">${w.tags.map((t) => `<span class="tag-chip">#${escapeHtml(t)}</span>`).join("")}</div>`
+              : ""
+          }
+          ${
+            Array.isArray(w.links) && w.links.length > 0
+              ? `<div class="sel-actions">
+                ${w.links
+                  .map(
+                    (lk) =>
+                      `<a class="btn ${lk.primary ? "btn-primary" : "btn-outline"} btn-sm" href="${escapeHtml(
+                        lk.url
+                      )}" target="_blank" rel="noopener noreferrer">${escapeHtml(lk.label)} ↗</a>`
+                  )
+                  .join("")}
+              </div>`
+              : ""
+          }
         </article>`
       )
       .join("");
@@ -396,6 +434,11 @@
   function renderEvents() {
     const filtered = DATA.events.filter((ev) => {
       if (state.eventCategory === "all") return true;
+      if (state.eventCategory === "SEL 與音樂療癒") {
+        return /SEL|社會情緒|弦外之音|音樂療癒|音樂療育|Mood Meter/i.test(
+          `${ev.title} ${ev.detail} ${ev.host}`
+        );
+      }
       if (state.eventCategory === "工作坊與交流") {
         return ["全國工作坊", "專題研習", "跨國交流"].includes(ev.category);
       }
@@ -862,6 +905,7 @@
     renderProfile(DATA);
     renderSignatureCourses(DATA.signatureCourses);
     renderInteractiveSites(DATA.interactiveSites);
+    renderSelWorkshops(DATA.selWorkshops);
     updateLessonCounts(DATA.lessons);
     renderLessons();
     renderSpecialDocs(DATA.specialDocs);
