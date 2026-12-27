@@ -49,7 +49,7 @@
   async function loadData() {
     if (window.location.protocol !== "file:") {
       try {
-        const res = await fetch("data/portfolio.json?v=20261228c", { cache: "no-cache" });
+        const res = await fetch("data/portfolio.json?v=20261228e", { cache: "no-cache" });
         if (res.ok) {
           DATA = await res.json();
           return DATA;
@@ -841,9 +841,10 @@
       });
     });
 
-    // Scroll progress bar + sticky shadow + active section highlight
+    // Scroll progress bar + sticky shadow + floating site-map button + active section highlight
     const navBar = $(".site-nav");
     const progressEl = $("#readingProgress");
+    const floatingMapBtn = $("#floatingMapBtn");
     const sections = ["melody", "form", "rhythm", "harmony", "timbre", "contact"]
       .map((id) => document.getElementById(id))
       .filter(Boolean);
@@ -855,6 +856,9 @@
         const max = document.documentElement.scrollHeight - window.innerHeight;
         progressEl.style.width = max > 0 ? `${Math.min(100, (y / max) * 100)}%` : "0%";
         navBar.classList.toggle("scrolled", y > 40);
+        if (floatingMapBtn) {
+          floatingMapBtn.classList.toggle("is-shown", y > 680);
+        }
 
         let current = "";
         sections.forEach((sec) => {

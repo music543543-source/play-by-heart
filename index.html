@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@400;600;700;900&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/style.css?v=20261228d" />
+  <link rel="stylesheet" href="css/style.css?v=20261228e" />
 </head>
 <body>
   <!-- Subtle editorial paper texture -->
@@ -119,16 +119,50 @@
       </div>
     </section>
 
-    <!-- Five Musical Elements Quick Index Strip -->
-    <div class="elements-strip">
-      <div class="container elements-strip-inner">
-        <a href="#melody" class="el-pill"><strong>旋律</strong><span>Melody · 關於佳慧</span></a>
-        <a href="#form" class="el-pill"><strong>曲式</strong><span>Form · 課程與教案</span></a>
-        <a href="#rhythm" class="el-pill"><strong>節奏</strong><span>Rhythm · 授課與講座</span></a>
-        <a href="#harmony" class="el-pill"><strong>和聲</strong><span>Harmony · 教學隨筆</span></a>
-        <a href="#timbre" class="el-pill"><strong>音色</strong><span>Timbre · 學生展演</span></a>
+    <!-- Five Musical Elements Site Map -->
+    <nav class="elements-strip" id="site-map" aria-label="網站導覽地圖">
+      <div class="container">
+        <div class="sitemap-head">
+          <div>
+            <p class="mini-label" style="margin:0;">SITE MAP · 網站導覽地圖</p>
+            <h2 class="sitemap-title">以音樂五大要素，快速探索整座教學誌</h2>
+          </div>
+          <span class="sitemap-hint">點選任一張樂章卡片，即可直達對應單元 ↓</span>
+        </div>
+        <div class="elements-strip-inner">
+          <a href="#melody" class="el-pill">
+            <span class="el-num">01 · MELODY</span>
+            <strong>旋律｜關於佳慧</strong>
+            <span class="el-desc">教學理念、核心強項、雙語與 SEL 認證</span>
+            <span class="el-go" aria-hidden="true">前往閱讀 ↘</span>
+          </a>
+          <a href="#form" class="el-pill">
+            <span class="el-num">02 · FORM</span>
+            <strong>曲式｜不務正樂</strong>
+            <span class="el-desc">5 門跨域課、7 個自製互動網、18 份 PDF</span>
+            <span class="el-go" aria-hidden="true">前往閱讀 ↘</span>
+          </a>
+          <a href="#rhythm" class="el-pill">
+            <span class="el-num">03 · RHYTHM</span>
+            <strong>節奏｜授課與講座</strong>
+            <span class="el-desc">8 場 SEL 專題、47 筆實踐、70 場講座表</span>
+            <span class="el-go" aria-hidden="true">前往閱讀 ↘</span>
+          </a>
+          <a href="#harmony" class="el-pill">
+            <span class="el-num">04 · HARMONY</span>
+            <strong>和聲｜著作與隨筆</strong>
+            <span class="el-desc">8 筆教科書期刊專文與 Facebook 現場手記</span>
+            <span class="el-go" aria-hidden="true">前往閱讀 ↘</span>
+          </a>
+          <a href="#timbre" class="el-pill">
+            <span class="el-num">05 · TIMBRE</span>
+            <strong>音色｜學生展演</strong>
+            <span class="el-desc">辛茵月的音悅客 × 吼~加減會一點影音</span>
+            <span class="el-go" aria-hidden="true">前往閱讀 ↘</span>
+          </a>
+        </div>
       </div>
-    </div>
+    </nav>
 
     <!-- ① MELODY · 旋律：關於佳慧與教學主旋律 -->
     <section class="section section-tinted" id="melody">
@@ -186,6 +220,11 @@
           </div>
           <div class="credentials-grid" id="credentialsGrid"></div>
         </div>
+
+        <nav class="chapter-footer-nav" aria-label="章節快速導覽">
+          <a href="#site-map" class="chapter-nav-btn">↑ 回到網站導覽地圖</a>
+          <a href="#form" class="chapter-nav-btn chapter-nav-next">下一樂章：曲式｜不務正樂與教案 ↓</a>
+        </nav>
       </div>
     </section>
 
@@ -283,6 +322,11 @@
           </div>
           <div class="special-docs-grid" id="specialDocsGrid"></div>
         </div>
+
+        <nav class="chapter-footer-nav" aria-label="章節快速導覽">
+          <a href="#site-map" class="chapter-nav-btn">↑ 回到網站導覽地圖</a>
+          <a href="#rhythm" class="chapter-nav-btn chapter-nav-next">下一樂章：節奏｜SEL 專題與全國講座 ↓</a>
+        </nav>
       </div>
     </section>
 
@@ -376,6 +420,11 @@
             </table>
           </div>
         </div>
+
+        <nav class="chapter-footer-nav" aria-label="章節快速導覽">
+          <a href="#site-map" class="chapter-nav-btn">↑ 回到網站導覽地圖</a>
+          <a href="#harmony" class="chapter-nav-btn chapter-nav-next">下一樂章：和聲｜受邀著作與教學隨筆 ↓</a>
+        </nav>
       </div>
     </section>
 
@@ -424,6 +473,11 @@
             <span>前往 Facebook「Sunny Hung」閱讀更多教學日常 ↗</span>
           </a>
         </div>
+
+        <nav class="chapter-footer-nav" aria-label="章節快速導覽">
+          <a href="#site-map" class="chapter-nav-btn">↑ 回到網站導覽地圖</a>
+          <a href="#timbre" class="chapter-nav-btn chapter-nav-next">下一樂章：音色｜學生展演與雙頻道 ↓</a>
+        </nav>
       </div>
     </section>
 
@@ -491,9 +545,19 @@
           <span class="video-hint">點擊卡片可於站內直接播放或前往 YouTube 觀看完整畫質</span>
         </div>
         <div class="video-grid" id="videoGrid"></div>
+
+        <nav class="chapter-footer-nav" aria-label="章節快速導覽">
+          <a href="#site-map" class="chapter-nav-btn">↑ 回到網站導覽地圖</a>
+          <a href="#top" class="chapter-nav-btn chapter-nav-next">↑ 回到頁首封面</a>
+        </nav>
       </div>
     </section>
   </main>
+
+  <!-- Floating Quick Return to Site Map -->
+  <a href="#site-map" class="floating-map-btn" id="floatingMapBtn" aria-label="回到網站導覽地圖">
+    <span>導覽地圖 ↑</span>
+  </a>
 
   <!-- Magazine Colophon / Footer -->
   <footer class="colophon" id="contact">
@@ -564,7 +628,7 @@
   </div>
 
   <!-- Local fallback data for seamless file:// AND http:// usage -->
-  <script src="data/portfolio-data.js?v=20261228c"></script>
-  <script src="js/app.js?v=20261228c"></script>
+  <script src="data/portfolio-data.js?v=20261228e"></script>
+  <script src="js/app.js?v=20261228e"></script>
 </body>
 </html>

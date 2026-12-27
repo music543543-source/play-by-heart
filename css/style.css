@@ -443,46 +443,189 @@ button, input, select {
 /* Five Musical Elements Index Strip */
 .elements-strip {
   background: var(--paper-card);
-  border-top: 1px solid var(--rule);
-  padding: 0.95rem 0;
+  border-top: 2px solid var(--terracotta);
+  border-bottom: 1px solid var(--rule-strong);
+  padding: 1.85rem 0 2.05rem;
+  scroll-margin-top: 76px;
+}
+
+.sitemap-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  margin-bottom: 1.15rem;
+}
+
+.sitemap-title {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+  margin: 0.2rem 0 0;
+  letter-spacing: 0.03em;
+}
+
+.sitemap-hint {
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--terracotta-dark);
+  background: var(--terracotta-soft);
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
 }
 
 .elements-strip-inner {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 0.75rem;
+  gap: 0.85rem;
 }
 
 .el-pill {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  text-align: center;
-  padding: 0.65rem 0.5rem;
-  border: 1px solid var(--rule);
+  align-items: flex-start;
+  text-align: left;
+  padding: 1rem 1rem 0.9rem;
+  border: 1px solid var(--rule-strong);
   border-radius: var(--radius-sm);
   background: var(--paper-bg);
-  transition: all 0.22s var(--ease);
+  transition: all 0.24s var(--ease);
+  box-shadow: 0 2px 6px rgba(42, 33, 27, 0.04);
 }
 
 .el-pill:hover {
   border-color: var(--terracotta);
   background: var(--paper-card);
-  transform: translateY(-2px);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(181, 87, 55, 0.12);
+}
+
+.el-num {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--ink-muted);
+  margin-bottom: 0.28rem;
 }
 
 .el-pill strong {
   font-family: var(--font-serif);
-  font-size: 1.02rem;
+  font-size: 1.04rem;
   font-weight: 700;
-  color: var(--terracotta);
-  letter-spacing: 0.12em;
+  color: var(--ink-primary);
+  letter-spacing: 0.04em;
+  line-height: 1.35;
 }
 
-.el-pill span {
-  font-size: 0.75rem;
+.el-pill:hover strong {
+  color: var(--terracotta);
+}
+
+.el-desc {
+  font-size: 0.78rem;
+  line-height: 1.55;
   color: var(--ink-secondary);
-  margin-top: 0.12rem;
+  margin-top: 0.35rem;
+  flex-grow: 1;
+}
+
+.el-go {
+  margin-top: 0.65rem;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--terracotta);
+  letter-spacing: 0.04em;
+  transition: transform 0.2s var(--ease);
+}
+
+.el-pill:hover .el-go {
+  transform: translateX(3px);
+}
+
+/* Per-Chapter Bottom Navigation & Floating Site-Map Return Pill */
+.chapter-footer-nav {
+  margin-top: 3.2rem;
+  padding-top: 1.45rem;
+  border-top: 1px dashed var(--rule-strong);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+
+.chapter-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.62rem 1.2rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--rule-strong);
+  background: var(--paper-card);
+  color: var(--ink-secondary);
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: all 0.22s var(--ease);
+  box-shadow: 0 2px 6px rgba(42, 33, 27, 0.04);
+}
+
+.chapter-nav-btn:hover {
+  border-color: var(--terracotta);
+  color: var(--terracotta);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(181, 87, 55, 0.12);
+}
+
+.chapter-nav-next {
+  background: var(--terracotta-soft);
+  border-color: rgba(181, 87, 55, 0.45);
+  color: var(--terracotta-dark);
+  font-weight: 600;
+}
+
+.chapter-nav-next:hover {
+  background: var(--terracotta);
+  border-color: var(--terracotta);
+  color: #fffdf9;
+}
+
+.floating-map-btn {
+  position: fixed;
+  right: 1.35rem;
+  bottom: 1.45rem;
+  z-index: 65;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.62rem 1.05rem;
+  border-radius: 999px;
+  background: rgba(255, 253, 249, 0.95);
+  border: 1.5px solid var(--terracotta);
+  color: var(--terracotta-dark);
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  box-shadow: 0 8px 22px rgba(42, 33, 27, 0.14);
+  backdrop-filter: blur(8px);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(12px);
+  transition: opacity 0.25s var(--ease), transform 0.25s var(--ease), background 0.2s ease, color 0.2s ease;
+}
+
+.floating-map-btn.is-shown {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.floating-map-btn:hover {
+  background: var(--terracotta);
+  color: #fffdf9;
+  transform: translateY(-2px);
 }
 
 .hero-lead {
