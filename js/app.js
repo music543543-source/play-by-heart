@@ -770,12 +770,6 @@
       }
     });
 
-    // Lectures PDF preview button
-    $("#previewLecturesPdfBtn").addEventListener("click", () => {
-      const doc = DATA.specialDocs.find((d) => d.id === "doc-113-lectures");
-      if (doc) openSpecialDocModal(doc);
-    });
-
     // Talks tab switcher
     $$(".tab-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
