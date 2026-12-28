@@ -33,7 +33,7 @@
   async function loadData() {
     if (window.location.protocol !== "file:") {
       try {
-        const res = await fetch("data/portfolio.json?v=20261228j", { cache: "no-cache" });
+        const res = await fetch("data/portfolio.json?v=20261228k", { cache: "no-cache" });
         if (res.ok) {
           DATA = await res.json();
           return DATA;
